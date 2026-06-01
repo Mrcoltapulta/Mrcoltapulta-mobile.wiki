@@ -2,3 +2,4 @@
 
 
 Welcome to the Mrcoltapulta-mobile wiki!
+[text](https://youtu.be/TIbTMjnRq-A?si=uqOn2O9qOfCafLl-)
