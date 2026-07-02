@@ -1,1 +1,2 @@
-Welcome to the Mrcoltapulta-mobile wiki!**f**c
+Welcome to the Mrcoltapulta-mobile wiki!
+## xd
